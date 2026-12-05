@@ -1,0 +1,6 @@
+model,cv_mae,cv_mae_std,best_params,seconds
+Gradient Boosting,4952038.780260368,127484.3511531159,"{'learning_rate': 0.05, 'max_leaf_nodes': 63}",23.2
+Decision Tree,5199998.897927415,132667.96116074038,"{'max_depth': 8, 'min_samples_leaf': 5}",10.4
+Linear Regression,5271724.551364908,146975.90025276758,{},7.9
+Ridge,5271729.903434669,146978.714970586,{'alpha': 0.1},4.0
+Baseline (predict the mean),6714872.526342888,197936.26291687987,{},9.7
