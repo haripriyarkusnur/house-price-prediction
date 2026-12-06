@@ -7,7 +7,7 @@ This is a **supervised regression** project built with scikit-learn and Streamli
 **Result:** on a held-out test set of 5,762 listings that was used only once, the tuned
 **Gradient Boosting** model's **typical error is 28.7%** of the price (median absolute percentage error).
 
-**🔗 Live app: https://chaibreak-house-price.streamlit.app**
+**🔗 Live app: https://chaibreak-house-price.netlify.app**
 
 ![App screenshot](reports/app.png)
 
@@ -76,7 +76,7 @@ house-price-prediction/
 Windows (PowerShell), Python 3.13:
 
 ```powershell
-git clone https://github.com/ChaiBreakEngineer/house-price-prediction.git
+git clone https://github.com/haripriyarkusnur/house-price-prediction.git
 cd house-price-prediction
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
